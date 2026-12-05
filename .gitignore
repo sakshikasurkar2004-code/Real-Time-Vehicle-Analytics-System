@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+cv_pipeline/venv/
+backend/venv/
+*.pt
+*.onnx
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Media / local videos
+mediamtx/videos/*.mp4
+!mediamtx/videos/.gitkeep
+
+# Environment / OS
+.env
+.DS_Store
+Thumbs.db

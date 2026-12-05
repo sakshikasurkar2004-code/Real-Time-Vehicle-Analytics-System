@@ -1,0 +1,15 @@
+# MediaMTX configuration for RTSP ingestion and HLS/WebRTC distribution
+logLevel: info
+logDestinations: [stdout]
+
+# RTSP server (used by FFmpeg publisher and CV pipeline)
+rtspAddress: :8554
+protocols: [tcp, udp]
+
+# HLS & WebRTC endpoints (optional live playback)
+hlsAddress: :8888
+webrtcAddress: :8889
+
+paths:
+  all:
+    source: publisher
